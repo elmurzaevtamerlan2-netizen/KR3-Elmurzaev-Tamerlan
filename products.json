@@ -1,0 +1,56 @@
+[
+  {
+    "id": 101,
+    "name": "Ноутбук NovaBook 15",
+    "price": 64990,
+    "category_id": 1,
+    "description": "Универсальный ноутбук для учёбы и работы.",
+    "sku": "NB-1501",
+    "stock": 8
+  },
+  {
+    "id": 102,
+    "name": "Ноутбук WorkPro 14",
+    "price": 82990,
+    "category_id": 1,
+    "description": "Компактная модель для продуктивной работы.",
+    "sku": "WP-1402",
+    "stock": 5
+  },
+  {
+    "id": 201,
+    "name": "Смартфон PixelOne",
+    "price": 39990,
+    "category_id": 2,
+    "description": "Смартфон с ярким экраном и хорошей камерой.",
+    "sku": "PO-2001",
+    "stock": 12
+  },
+  {
+    "id": 202,
+    "name": "Смартфон Smart X",
+    "price": 27990,
+    "category_id": 2,
+    "description": "Практичный смартфон на каждый день.",
+    "sku": "SX-2002",
+    "stock": 15
+  },
+  {
+    "id": 301,
+    "name": "Наушники SoundBeat",
+    "price": 5990,
+    "category_id": 3,
+    "description": "Беспроводные наушники для музыки и звонков.",
+    "sku": "SB-3001",
+    "stock": 20
+  },
+  {
+    "id": 302,
+    "name": "Мышь OfficeClick",
+    "price": 1490,
+    "category_id": 3,
+    "description": "Компактная беспроводная мышь.",
+    "sku": "OC-3002",
+    "stock": 30
+  }
+]

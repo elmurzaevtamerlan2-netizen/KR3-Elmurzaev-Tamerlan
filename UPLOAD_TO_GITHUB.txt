@@ -1,0 +1,19 @@
+1) Создай пустой репозиторий на GitHub: KR3-Elmurzaev-Tamerlan.
+2) Открой терминал в распакованной папке и выполни:
+   git init
+   git add README.md .gitignore bootstrap.php public src views dataset
+   git commit -m "feat: add MVC application skeleton"
+   git add docs/Практическая-работа-07.docx
+   git commit -m "feat: implement routing and controllers"
+   git add src/Models src/Repositories dataset/products.json dataset/categories.json
+   git commit -m "feat: add product models and repository"
+   git add src/Services src/Controllers/CartController.php views/cart.php dataset/cart_cases.json
+   git commit -m "feat: implement shopping cart"
+   git add src/Validators src/Controllers/CheckoutController.php views/checkout.php views/success.php dataset/order_cases.json dataset/delivery_methods.json
+   git commit -m "feat: implement checkout and validation"
+   git add .
+   git commit -m "refactor: harden MVC architecture and add reports"
+   git branch -M main
+   git remote add origin https://github.com/ВАШ_ЛОГИН/KR3-Elmurzaev-Tamerlan.git
+   git push -u origin main
+3) Замени ВАШ_ЛОГИН на свой логин GitHub.

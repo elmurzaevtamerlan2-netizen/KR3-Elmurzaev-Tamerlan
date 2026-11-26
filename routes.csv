@@ -1,0 +1,11 @@
+method,path,handler,description
+GET,/,HomeController@index,Главная страница
+GET,/catalog,CatalogController@index,Каталог товаров
+GET,/product/{id},CatalogController@show,Карточка товара
+GET,/cart,CartController@index,Корзина
+POST,/cart/add,CartController@add,Добавить товар
+POST,/cart/update,CartController@update,Изменить количество
+POST,/cart/remove,CartController@remove,Удалить позицию
+GET,/checkout,CheckoutController@show,Форма оформления
+POST,/checkout,CheckoutController@store,Создать заказ
+GET,/order/success,CheckoutController@success,Подтверждение заказа

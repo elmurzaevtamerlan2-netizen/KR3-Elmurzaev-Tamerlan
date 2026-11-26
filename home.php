@@ -1,0 +1,3 @@
+<section class="hero"><p class="eyebrow">Практические работы №7–11</p><h1><?= e($page['shop_name'] ?? 'Интернет-магазин') ?></h1><p><?= e($page['description'] ?? '') ?></p><a class="button" href="/catalog">Перейти в каталог</a></section>
+<section><h2>Преимущества</h2><div class="grid"><?php foreach (($page['advantages'] ?? []) as $advantage): ?><article class="card"><?= e($advantage) ?></article><?php endforeach; ?></div></section>
+<section><h2>Популярные товары</h2><div class="grid"><?php foreach ($products as $product): ?><article class="card"><h3><?= e($product->name) ?></h3><p><?= e($product->formattedPrice()) ?></p><a href="/product/<?= e($product->id) ?>">Подробнее</a></article><?php endforeach; ?></div></section>

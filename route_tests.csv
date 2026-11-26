@@ -1,0 +1,12 @@
+method,path,expected_status,expected_result
+GET,/,200,Главная страница
+GET,/catalog,200,Каталог
+GET,/product/101,200,Карточка товара
+GET,/product/999,404,Товар не найден
+GET,/cart,200,Корзина
+GET,/checkout,200,Форма заказа
+POST,/cart/add,303,Перенаправление после добавления
+POST,/cart/update,303,Перенаправление после изменения
+POST,/cart/remove,303,Перенаправление после удаления
+POST,/checkout,303,Перенаправление на подтверждение
+GET,/unknown,404,Страница 404

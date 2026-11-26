@@ -1,0 +1,38 @@
+[
+  {
+    "case": "Пустая форма",
+    "data": {},
+    "expected": "Ошибки обязательных полей"
+  },
+  {
+    "case": "Неверный email",
+    "data": {
+      "name": "Тест",
+      "email": "wrong",
+      "phone": "+70000000000",
+      "delivery_id": "pickup"
+    },
+    "expected": "Ошибка email"
+  },
+  {
+    "case": "Неизвестная доставка",
+    "data": {
+      "name": "Тест",
+      "email": "test@example.com",
+      "phone": "+70000000000",
+      "delivery_id": "fake"
+    },
+    "expected": "Ошибка способа доставки"
+  },
+  {
+    "case": "Корректный заказ",
+    "data": {
+      "name": "Тестовый Покупатель",
+      "email": "test@example.com",
+      "phone": "+70000000000",
+      "delivery_id": "pickup",
+      "address": "Самовывоз"
+    },
+    "expected": "Заказ сохранён"
+  }
+]

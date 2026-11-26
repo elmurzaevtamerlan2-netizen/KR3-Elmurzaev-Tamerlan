@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Ноутбуки",
+    "slug": "laptops"
+  },
+  {
+    "id": 2,
+    "name": "Смартфоны",
+    "slug": "phones"
+  },
+  {
+    "id": 3,
+    "name": "Аксессуары",
+    "slug": "accessories"
+  }
+]

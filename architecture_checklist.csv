@@ -1,0 +1,9 @@
+item,implementation
+Namespace,App namespace для классов в src
+Autoload,spl_autoload_register в bootstrap.php
+HTTP methods,GET для чтения и POST для изменений
+Escaping,e() через htmlspecialchars
+Repository,ProductRepository и OrderRepository
+Session,Запускается в public/index.php
+Validation,CartService и OrderValidator
+Error handling,404 и обработчик исключений в Router
